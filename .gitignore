@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+
+# Environment secrets
+.env
+.env.local
+*.log
+
+# Environment files
+.env.*
+!.env.example
+
+# Uploaded files and private data
+uploads/
+backend/uploads/
+frontend/uploads/
+
+# Local databases and temporary files
+*.sqlite
+*.db
+.DS_Store
